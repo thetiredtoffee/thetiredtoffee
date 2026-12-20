@@ -26,15 +26,13 @@ Everton's motto is ***Nil Satis Nisi Optimum***: Nothing but the best is good en
 
 So I swapped one word. ***Nil Satis Nisi Minimum***: Nothing but the minimum. It's not an excuse to slack. It's a philosophy for building things without letting them eat your life.
 
-- 🎯 **Enough is a target, not a failure.** The minimum that works is often more than enough. Ship it, then let real people tell you what "better" means.
-- 🐢 **Small beats perfect.** A tiny thing shipped this week beats a perfect thing that never leaves my laptop.
-- 🛋️ **Rest is part of the build.** I value work-life balance. There's a day job, a life, and a football club that tests my patience every weekend. Side projects fit around those, never the other way round.
-- 🔋 **Burnout is the only deadline.** No countdown and no streak to protect. When it stops being fun, I stop.
-- 🎪 **Fun counts.** Some ships will be useful. Some will be gloriously pointless. Both count.
+- 🎯 **Enough is a target, not a failure.** The minimum that works is often more than enough. Do it once, do it right.
+- 🛋️ **Rest is part of the build.** I value work-life balance. There's a day job, a life, and a football club that tests my patience every weekend. I work to live, not live to work.
+- 🎪 **Fun counts.** Some of the things I work on might be useful. Some might be straight-up pointless. Both matter and it's the effort that counts.
 
-## 🗓️ One ship a week, until I burn out
+## 🗓️ Working till I Burn Out
 
-Every week I ship something new, in public. Sometimes a useful tool, sometimes an app or a game, sometimes something wacky just for fun. No end date. I stop when I burn out. Every ship gets its own repo, a demo, and an honest write-up of what worked and what broke.
+Every week I ship something new. Sometimes a useful tool, sometimes an app or a game, sometimes something wacky just for fun. No end date. I stop when I burn out or start working on something big that requires more of my time.
 
 | GW | Kick-off | Fixture | Result |
 |:--:|:---------|:--------|:------:|
@@ -43,21 +41,17 @@ Every week I ship something new, in public. Sometimes a useful tool, sometimes a
 | 3 | 4 Jan | **English cards** · Graded sentence cards you can shuffle and share | 🔜 |
 | 4+ | Every week after | Announced as they ship | 🔜 |
 
-## 💼 The day job
+## 💼 My Background
 
-- 🏢 **Research Analyst, JLL Research & Advisory.** Market research, feasibility studies, and quarterly sector research for Singapore.
-- 📈 **Before that:** Private capital markets at CapitaLand (data rooms, fund data, Power BI, and an internal AI chatbot over CRM data), data analyst at City Developments, and marketing analytics at American Express.
-- 🎓 **BSc Business Analytics**, Singapore University of Social Sciences (2025).
+- 🏢 **Current Role:** Research Analyst, JLL Singapore
+- 📈 **Before that:** Private funds, analytics and operations at CapitaLand Investment, City Developments Limited and American Express
+- 🎓 **Academic Background:** BSc Business Analytics, Singapore University of Social Sciences (2025)
 
-I spend my days turning messy data into decisions. On the side, I turn it into things people can actually use (or just laugh at).
+## 🧃 Quick Facts
 
-## 🧃 Quick facts
-
-- ⚽ **Supports:** Everton. Yes, on purpose.
-- 😴 **Energy level:** Low. **Output:** Weekly.
-- 🗣️ **Speaks:** English, Malay, and a bit of Bahasa Indonesia.
-- 🧠 **Superpower:** Turning a 40-tab spreadsheet into one chart people actually read.
-- 🛑 **Will not do:** Hustle culture, 5am routines, or "rise and grind".
+- ⚽ **Supports:** Everton. Yes, on purpose. The guy who introduced the club to me was (and still is) a Liverp**l fan.
+- 🥊 **Hobbies:** Boxing, Judo, Reading (mostly fantasy and sci-fi fiction).
+- 🗣️ **Greatest Achievement:** Losing 12kg in 7 weeks.
 
 ## 🧰 Kit
 
