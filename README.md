@@ -27,8 +27,8 @@ Everton's motto is ***Nil Satis Nisi Optimum***: Nothing but the best is good en
 So I swapped one word. ***Nil Satis Nisi Minimum***: Nothing but the minimum. It's not an excuse to slack. It's a philosophy for building things without letting them eat your life.
 
 - 🎯 **Enough is a target, not a failure.** The minimum that works is often more than enough. Do it once, do it right.
-- 🛋️ **Rest is part of the build.** I value work-life balance. There's a day job, a life, and a football club that tests my patience every weekend. I work to live, not live to work.
-- 🎪 **Fun counts.** Some of the things I work on might be useful. Some might be straight-up pointless. Both matter and it's the effort that counts.
+- 🛋️ **Rest is part of the build.** I value work-life balance, and I work to live, not live to work.
+- 🎪 **Fun counts.** Some of the things I work on might be useful. Some might be straight-up pointless. It's the effort that counts :)
 
 ## 🗓️ Working till I Burn Out
 
