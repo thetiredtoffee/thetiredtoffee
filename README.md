@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:003399,100:1a5fd0&height=200&section=header&text=Nil%20Satis%20Nisi%20Minimum&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=the%20tired%20toffee%20%C2%B7%20Singapore&descAlignY=58&descSize=16" alt="Nil Satis Nisi Minimum" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1A5FD0&center=true&vCenter=true&width=560&lines=Research+analyst+by+day;Builder+by+night;One+ship+a+week.;Until+I+burn+out.;Currently%3A+Tired.+Building+anyway." alt="Research analyst by day. Builder by night." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1A5FD0&center=true&vCenter=true&width=560&lines=Research+analyst+by+day;Builder+by+night;Shipping+things+when+they%27re+done.;Until+I+burn+out.;Currently%3A+Tired.+Building+anyway." alt="Research analyst by day. Builder by night." />
 
 <br/>
 
@@ -32,14 +32,21 @@ So I swapped one word. ***Nil Satis Nisi Minimum***: Nothing but the minimum. It
 
 ## 🗓️ Working till I Burn Out
 
-Every week I ship something new. Sometimes a useful tool, sometimes an app or a game, sometimes something wacky just for fun. No end date. I stop when I burn out or start working on something big that requires more of my time.
+I ship things as and when they're done, and I might have a few on the go at once. Sometimes a useful tool, sometimes an app or a game, sometimes something wacky just for fun. No schedule, no end date. I stop when I burn out or start working on something big that requires more of my time.
 
-| GW | Kick-off | Fixture | Result |
-|:--:|:---------|:--------|:------:|
-| 1 | 21 Dec | **KampungSG** · How's Singapore feeling today? | ⏳ Kick-off |
-| 2 | 28 Dec | **Got Seat Or Not?** · An MRT game about one thing: Getting a seat | 🔜 |
-| 3 | 4 Jan | **English cards** · Graded sentence cards you can shuffle and share | 🔜 |
-| 4+ | Every week after | Announced as they ship | 🔜 |
+### 🔨 Ongoing
+
+| Project | What it is |
+|:--------|:-----------|
+| **KampungSG** | How's Singapore feeling today? |
+| **Personal website** | One page with everything I'm up to |
+
+### 🔜 Pipeline
+
+| Project | What it is |
+|:--------|:-----------|
+| **Got Seat Or Not?** | An MRT game about one thing: Getting a seat |
+| **English cards** | Graded sentence cards you can shuffle and share |
 
 ## 💼 My Background
 
