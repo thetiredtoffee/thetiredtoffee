@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003399,100:1a5fd0&height=200&section=header&text=Nil%20Satis%20Nisi%20Minimum&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=the%20tired%20toffee%20%C2%B7%20Singapore&descAlignY=58&descSize=16" alt="Nil Satis Nisi Minimum" width="100%" />
+<img src="./banner.svg" alt="Nil Satis Nisi Minimum" width="100%" />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1A5FD0&center=true&vCenter=true&width=560&height=30&lines=Mohamed+Hambali;Research+Analyst;Need+Kopi+O+Kosong+Peng" alt="Mohamed Hambali. Research Analyst. Need Kopi O Kosong Peng." />
 
 <br/>
