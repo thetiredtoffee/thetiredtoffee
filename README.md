@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:003399,100:1a5fd0&height=200&section=header&text=Nil%20Satis%20Nisi%20Minimum&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=the%20tired%20toffee%20%C2%B7%20Singapore&descAlignY=58&descSize=16" alt="Nil Satis Nisi Minimum" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1A5FD0&center=true&vCenter=true&width=560&lines=Research+analyst+by+day;Builder+by+night;Shipping+things+when+they%27re+done.;Until+I+burn+out.;Currently%3A+Tired.+Building+anyway." alt="Research analyst by day. Builder by night." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1A5FD0&center=true&vCenter=true&width=560&lines=Mohamed+Hambali;Research+Analyst;Need+Kopi+O+Kosong+Peng" alt="Mohamed Hambali. Research Analyst. Need Kopi O Kosong Peng." />
 
 <br/>
 
@@ -18,35 +18,36 @@
 
 ---
 
-Hi, I'm **Hambali** 👋 A perpetually tired Everton fan in Singapore, a research analyst by day, and a builder by night (when I'm not falling asleep).
+Hi, I'm **Hambali** from Singapore! Welcome to my GitHub!
 
 ## 🧘 Nil Satis Nisi Minimum
 
 Everton's motto is ***Nil Satis Nisi Optimum***: Nothing but the best is good enough. I love the club. I'm less sold on the motto.
 
-So I swapped one word. ***Nil Satis Nisi Minimum***: Nothing but the minimum. It's not an excuse to slack. It's a philosophy for building things without letting them eat your life.
+So I swapped one word. ***Nil Satis Nisi Minimum***: Nothing but the minimum. It's not an excuse to slack. It's a chill philosophy I live and breathe by.
 
 - 🎯 **Enough is a target, not a failure.** The minimum that works is often more than enough. Do it once, do it right.
 - 🛋️ **Rest is part of the build.** I value work-life balance, and I work to live, not live to work.
 - 🎪 **Fun counts.** Some of the things I work on might be useful. Some might be straight-up pointless. It's the effort that counts :)
 
-## 🗓️ Working till I Burn Out
+### ✅ Completed
 
-I ship things as and when they're done, and I might have a few on the go at once. Sometimes a useful tool, sometimes an app or a game, sometimes something wacky just for fun. No schedule, no end date. I stop when I burn out or start working on something big that requires more of my time.
+| Project | What it is |
+|:--------|:-----------|
+| **[Personal website](https://thetiredtoffee.com)** | One page with everything I'm up to |
 
 ### 🔨 Ongoing
 
 | Project | What it is |
 |:--------|:-----------|
 | **KampungSG** | How's Singapore feeling today? |
-| **Personal website** | One page with everything I'm up to |
 
 ### 🔜 Pipeline
 
 | Project | What it is |
 |:--------|:-----------|
 | **Got Seat Or Not?** | An MRT game about one thing: Getting a seat |
-| **English cards** | Graded sentence cards you can shuffle and share |
+| **ActNatural** | Stay in the loop on whatever anyone brings up |
 
 ## 💼 My Background
 
