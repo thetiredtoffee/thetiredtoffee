@@ -31,6 +31,7 @@ So I swapped one word. ***Nil Satis Nisi Minimum***: Nothing but the minimum. It
 | Project | What it is |
 |:--------|:-----------|
 | **[Personal website](https://thetiredtoffee.com)** | One page with everything I'm up to |
+| **[Overpriced or Not](https://overpricedornot.thetiredtoffee.com)** | Checks if an HDB resale asking price is too high, using real sales nearby |
 
 ### 🔨 Ongoing
 
