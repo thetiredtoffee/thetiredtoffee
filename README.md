@@ -43,7 +43,7 @@ So I swapped one word. ***Nil Satis Nisi Minimum***: Nothing but the minimum. It
 
 | Project | What it is |
 |:--------|:-----------|
-| **Got Seat Or Not?** | An MRT game about one thing: Getting a seat |
+| **One Seat** | One Seat to Rule Them All: An MRT game about getting a seat |
 | **ActNatural** | Stay in the loop on whatever anyone brings up |
 
 ## 💼 My Background
